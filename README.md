@@ -1,0 +1,2 @@
+# Functional_Safety_and_Fault-Tolerant_Software_Solutions_for_Steer-by-Wire_Systems
+This paper proposes a modular software architecture for Steer-by-Wire (SbW) systems to ensure functional safety. Aligned with ISO 26262, the design uses real-time diagnostics to maintain fail-operational behavior during single-point failures. Validated via testing, these strategies boost reliability for the transition to autonomous driving.
